@@ -252,6 +252,8 @@ class Vite implements RequirementsInterface
         $preloads[$file] = [
             'path' => $path,
             'as' => 'script',
+            // Module scripts are always fetched in CORS mode
+            'crossorigin' => $options['crossorigin'] ?? 'anonymous',
         ];
 
         foreach ($resource['imports'] ?? [] as $import) {
@@ -298,6 +300,8 @@ class Vite implements RequirementsInterface
         $preloads[$file] = [
             'path' => $path,
             'as' => 'style',
+            // Stylesheets are not fetched in CORS mode unless the caller asks
+            'crossorigin' => $options['crossorigin'] ?? null,
         ];
 
         Requirements::css($path, $media, $options);
@@ -323,6 +327,8 @@ class Vite implements RequirementsInterface
             'path' => $path,
             'as' => $as,
             'type' => $type,
+            // Fonts are always fetched in CORS mode
+            'crossorigin' => strtolower($as) === 'font' ? 'anonymous' : null,
         ];
     }
 
@@ -355,11 +361,13 @@ class Vite implements RequirementsInterface
             $rel = $this->isJsPath($file['path']) ? 'modulepreload' : 'preload';
             unset($file['path']);
 
+            // $file carries as/type/crossorigin, set where the real tag is
+            // emitted so the preload always matches the request it is meant to
+            // satisfy. Spread first so it cannot override rel/href.
             $tag = HTML::createTag('link', [
+                ...$file,
                 'rel' => $rel,
                 'href' => $fullPath,
-                'crossorigin' => true,
-                ...$file,
             ]);
 
             Requirements::insertHeadTags($tag);
