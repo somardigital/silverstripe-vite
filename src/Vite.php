@@ -197,6 +197,14 @@ class Vite implements RequirementsInterface
         return $this->getDefaultInstance()->devServerResourceUrl($file);
     }
 
+    /**
+     * Get the default instance's manifest provider
+     */
+    public function getManifestProvider(): ManifestProvider
+    {
+        return $this->getDefaultInstance()->getManifestProvider();
+    }
+
     public function isDisabledNonceFile(string $file): bool
     {
         return $this->getDefaultInstance()->isDisabledNonceFile($file);

@@ -209,6 +209,14 @@ class ViteInstanceTest extends SapphireTest
         $this->assertSame('http://one.test:5173/main.js', Vite::singleton()->devServerResourceUrl('main.js'));
     }
 
+    public function testViteKeepsManifestProviderGetter(): void
+    {
+        $this->assertSame(
+            Vite::for('one')->getManifestProvider(),
+            Vite::singleton()->getManifestProvider()
+        );
+    }
+
     private function useManifest(array $manifest): void
     {
         $property = new ReflectionProperty(ViteInstance::class, 'isDevServerRunning');
