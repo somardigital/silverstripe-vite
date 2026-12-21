@@ -1,0 +1,6 @@
+---
+Name: vite
+---
+Somar\Vite\ViteRegistry:
+  default: default
+  dev_client_mode: one

@@ -9,4 +9,9 @@
         <!-- You may need to use this exclusion if you override some core methods -->
         <!--<exclude name="PSR1.Methods.CamelCapsMethodName.NotCamelCaps" />-->
     </rule>
+
+    <!-- Allow non-namespaced test classes -->
+    <rule ref="PSR1.Classes.ClassDeclaration">
+        <exclude-pattern>tests/*</exclude-pattern>
+    </rule>
 </ruleset>

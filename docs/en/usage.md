@@ -7,6 +7,12 @@ Vite::javascript('path/to/your/script.js');
 Vite::css('path/to/your/style.css');
 ```
 
+If you have multiple Vite instances configured, you can target a specific instance:
+```php
+Vite::for('theme2')->javascript('themes/theme2/src/js/main.js');
+Vite::cssFor('theme2', 'themes/theme2/src/css/main.css');
+```
+
 ## Preloading Resources
 To preload resources for performance optimization:
 ```php
@@ -17,6 +23,11 @@ Vite::preload('path/to/resource', 'asType', 'mimeType');
 To manually initialize the Vite development server and React refresh:
 ```php
 Vite::configDevServer($isReact = true);
+```
+
+If you are using multiple instances, call this on each instance that serves React, before loading its scripts:
+```php
+Vite::for('theme2')->configDevServer($isReact = true);
 ```
 
 ## Methods Overview

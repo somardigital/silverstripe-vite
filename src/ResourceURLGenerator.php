@@ -21,6 +21,25 @@ class ResourceURLGenerator extends SimpleResourceURLGenerator
     private static array $disabled_nonce_paths = [];
 
     /**
+     * Runtime list of paths to disable nonce for.
+     *
+     * This is used for files discovered from manifests during a request.
+     *
+     * @var array<string,bool>
+     */
+    private static array $runtimeDisabledNoncePaths = [];
+
+    public function addDisabledNoncePath(string $path): void
+    {
+        ResourceURLGenerator::$runtimeDisabledNoncePaths[$path] = true;
+    }
+
+    public function removeDisabledNoncePath(string $path): void
+    {
+        unset(ResourceURLGenerator::$runtimeDisabledNoncePaths[$path]);
+    }
+
+    /**
      * Return the URL for a resource, prefixing with Director::baseURL() and suffixing with a nonce
      *
      * @param string|ModuleResource $relativePath File or directory path relative to BASE_PATH
@@ -34,10 +53,10 @@ class ResourceURLGenerator extends SimpleResourceURLGenerator
         }
 
         // If the path is not disabled, use the default behaviour
-        if (
-            !in_array($relativePath, $this->config()->get('disabled_nonce_paths')) &&
-            !Vite::singleton()->isDisabledNoncePath($relativePath)
-        ) {
+        $disabledConfigured = in_array($relativePath, (array) $this->config()->get('disabled_nonce_paths'), true);
+        $disabledRuntime = !empty(ResourceURLGenerator::$runtimeDisabledNoncePaths[$relativePath]);
+
+        if (!$disabledConfigured && !$disabledRuntime) {
             return parent::urlForResource($relativePath);
         }
 

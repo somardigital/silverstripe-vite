@@ -1,7 +1,9 @@
 node_modules/
 /vendor/
+/public/
 .DS_Store
 composer.lock
 *.js.map
 *.css.map
 yarn-error.log
+.phpunit.result.cache
