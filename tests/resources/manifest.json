@@ -1,0 +1,155 @@
+{
+  "_vendor-Bb_T3VKX.js": {
+    "file": "assets/vendor-Bb_T3VKX.js",
+    "name": "vendor"
+  },
+  "node_modules/@material-symbols/font-400/material-symbols-outlined.woff2": {
+    "file": "assets/material-symbols-outlined-DYIxNeWa.woff2",
+    "src": "node_modules/@material-symbols/font-400/material-symbols-outlined.woff2"
+  },
+  "node_modules/@material-symbols/font-700/material-symbols-outlined.woff2": {
+    "file": "assets/material-symbols-outlined-D8dZT_yv.woff2",
+    "src": "node_modules/@material-symbols/font-700/material-symbols-outlined.woff2"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-Black.ttf": {
+    "file": "assets/PlayfairDisplay-Black-DtUWb3D9.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-Black.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-BlackItalic.ttf": {
+    "file": "assets/PlayfairDisplay-BlackItalic-D3HfjSBJ.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-BlackItalic.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-Bold.ttf": {
+    "file": "assets/PlayfairDisplay-Bold-D2gFD-yB.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-Bold.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-BoldItalic.ttf": {
+    "file": "assets/PlayfairDisplay-BoldItalic-De6eWMk2.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-BoldItalic.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-ExtraBold.ttf": {
+    "file": "assets/PlayfairDisplay-ExtraBold-DYpDnXtB.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-ExtraBold.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-ExtraBoldItalic.ttf": {
+    "file": "assets/PlayfairDisplay-ExtraBoldItalic-UzvMMQrD.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-ExtraBoldItalic.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-Italic.ttf": {
+    "file": "assets/PlayfairDisplay-Italic-hHZvuuTm.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-Italic.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-Medium.ttf": {
+    "file": "assets/PlayfairDisplay-Medium-BzLTbinx.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-Medium.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-MediumItalic.ttf": {
+    "file": "assets/PlayfairDisplay-MediumItalic-CLs1WC8M.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-MediumItalic.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-Regular.ttf": {
+    "file": "assets/PlayfairDisplay-Regular-BaRvtBx9.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-Regular.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-SemiBold.ttf": {
+    "file": "assets/PlayfairDisplay-SemiBold-CPtEoUKW.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-SemiBold.ttf"
+  },
+  "themes/app/src/fonts/Playfair Display/PlayfairDisplay-SemiBoldItalic.ttf": {
+    "file": "assets/PlayfairDisplay-SemiBoldItalic-DTf4Smml.ttf",
+    "src": "themes/app/src/fonts/Playfair Display/PlayfairDisplay-SemiBoldItalic.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-Black.ttf": {
+    "file": "assets/Roboto-Black-qr0G-G-3.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-Black.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-BlackItalic.ttf": {
+    "file": "assets/Roboto-BlackItalic-Cd5WMiKN.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-BlackItalic.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-Bold.ttf": {
+    "file": "assets/Roboto-Bold-BKtbn9Wi.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-Bold.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-BoldItalic.ttf": {
+    "file": "assets/Roboto-BoldItalic-DLtOeeWN.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-BoldItalic.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-Italic.ttf": {
+    "file": "assets/Roboto-Italic-Dxo79a56.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-Italic.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-Light.ttf": {
+    "file": "assets/Roboto-Light-y85UWPYz.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-Light.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-LightItalic.ttf": {
+    "file": "assets/Roboto-LightItalic-CubrlQUP.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-LightItalic.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-Medium.ttf": {
+    "file": "assets/Roboto-Medium-CFKDKRMh.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-Medium.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-MediumItalic.ttf": {
+    "file": "assets/Roboto-MediumItalic-DZe-jd04.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-MediumItalic.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-Regular.ttf": {
+    "file": "assets/Roboto-Regular-BHeBnKzs.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-Regular.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-Thin.ttf": {
+    "file": "assets/Roboto-Thin-D4yhO5KI.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-Thin.ttf"
+  },
+  "themes/app/src/fonts/Roboto/Roboto-ThinItalic.ttf": {
+    "file": "assets/Roboto-ThinItalic-CPv9ZWAH.ttf",
+    "src": "themes/app/src/fonts/Roboto/Roboto-ThinItalic.ttf"
+  },
+  "themes/app/src/js/main.js": {
+    "file": "assets/main-CQR3FgWa.js",
+    "name": "main",
+    "src": "themes/app/src/js/main.js",
+    "isEntry": true,
+    "imports": [
+      "_vendor-Bb_T3VKX.js"
+    ],
+    "css": [
+      "assets/main-CwpJinQU.css"
+    ],
+    "assets": [
+      "assets/material-symbols-outlined-DYIxNeWa.woff2",
+      "assets/material-symbols-outlined-D8dZT_yv.woff2",
+      "assets/PlayfairDisplay-Regular-BaRvtBx9.ttf",
+      "assets/PlayfairDisplay-Medium-BzLTbinx.ttf",
+      "assets/PlayfairDisplay-SemiBold-CPtEoUKW.ttf",
+      "assets/PlayfairDisplay-Bold-D2gFD-yB.ttf",
+      "assets/PlayfairDisplay-ExtraBold-DYpDnXtB.ttf",
+      "assets/PlayfairDisplay-Black-DtUWb3D9.ttf",
+      "assets/PlayfairDisplay-Italic-hHZvuuTm.ttf",
+      "assets/PlayfairDisplay-MediumItalic-CLs1WC8M.ttf",
+      "assets/PlayfairDisplay-SemiBoldItalic-DTf4Smml.ttf",
+      "assets/PlayfairDisplay-BoldItalic-De6eWMk2.ttf",
+      "assets/PlayfairDisplay-ExtraBoldItalic-UzvMMQrD.ttf",
+      "assets/PlayfairDisplay-BlackItalic-D3HfjSBJ.ttf",
+      "assets/Roboto-Thin-D4yhO5KI.ttf",
+      "assets/Roboto-Light-y85UWPYz.ttf",
+      "assets/Roboto-Regular-BHeBnKzs.ttf",
+      "assets/Roboto-Medium-CFKDKRMh.ttf",
+      "assets/Roboto-Bold-BKtbn9Wi.ttf",
+      "assets/Roboto-Black-qr0G-G-3.ttf",
+      "assets/Roboto-ThinItalic-CPv9ZWAH.ttf",
+      "assets/Roboto-LightItalic-CubrlQUP.ttf",
+      "assets/Roboto-Italic-Dxo79a56.ttf",
+      "assets/Roboto-MediumItalic-DZe-jd04.ttf",
+      "assets/Roboto-BoldItalic-DLtOeeWN.ttf",
+      "assets/Roboto-BlackItalic-Cd5WMiKN.ttf"
+    ]
+  },
+  "themes/app/src/scss/editor.scss": {
+    "file": "assets/editor-ZHK4ryFy.css",
+    "src": "themes/app/src/scss/editor.scss",
+    "isEntry": true
+  }
+}
