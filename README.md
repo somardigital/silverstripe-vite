@@ -22,8 +22,6 @@ composer require "somardigital/silverstripe-vite"
 
 ## Todo
 
-* Add unit tests
-* Fix CI
+* Run PHPUnit in CI
 * Implement usage in templates
-* Allow multiple manifest files (done)
-* Add support for modules
+* Support `vendor/module:path` build paths, and document module builds
